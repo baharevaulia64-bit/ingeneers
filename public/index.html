@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Школа 2072 | ИТ-вертикаль</title>
+    
+    <!-- Шрифты -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Иконки Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Наши стили -->
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <!-- Шапка -->
+    <header class="header">
+        <div class="container">
+            <div class="logo-container">
+                <div class="university-logo">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+                <div class="university-name">
+                    Школа 2072
+                    <span class="university-subtitle">Поступление в ИТ-вертикаль</span>
+                </div>
+            </div>
+            <div class="badge">
+                <i class="fas fa-star"></i>
+                Проект Департамента образования
+            </div>
+        </div>
+    </header>
+
+    <!-- Основной контейнер -->
+    <div class="main-container">
+        <!-- Боковая панель навигации -->
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <i class="fas fa-bars"></i>
+                <span>Навигация</span>
+            </div>
+            <ul class="sidebar-menu">
+                <li class="active" data-page="main">
+                    <i class="fas fa-home"></i>
+                    <span>Главная</span>
+                </li>
+                <li data-page="lists">
+                    <i class="fas fa-list-ol"></i>
+                    <span>Конкурсные списки 7 класс</span>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Основной контент -->
+        <main class="main-content">
+            <!-- Главная страница -->
+            <div id="main" class="page active">
+                <h1>
+                    <i class="fas fa-graduation-cap"></i>
+                    Добро пожаловать
+                </h1>
+
+                <div class="hero-block">
+                    <div class="hero-title">
+                        <i class="fas fa-rocket"></i> ИТ-вертикаль в Москве
+                    </div>
+                    <div class="hero-text">
+                        «ИТ-вертикаль» — это городской образовательный проект для учащихся 7–9 классов,
+                        которые хотят развиваться в сфере информационных технологий.
+                    </div>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-question-circle"></i>
+                        </div>
+                        <div class="feature-title">Почему это важно?</div>
+                        <ul class="feature-list">
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span>Углублённое изучение математики и информатики</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span>Практические навыки программирования</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span>Проектная деятельность и хакатоны</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span>Подготовка к ОГЭ и профильным олимпиадам</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="feature-title">Преимущества для учеников</div>
+                        <ul class="feature-list">
+                            <li>
+                                <i class="fas fa-flask"></i>
+                                <span>Современные ИТ-лаборатории</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-chalkboard-teacher"></i>
+                                <span>Преподаватели-практики из ИТ-индустрии</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-calendar-alt"></i>
+                                <span>Участие в предпрофессиональных каникулах</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-certificate"></i>
+                                <span>Цифровые сертификаты и портфолио</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="school-banner">
+                    <div class="school-banner-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div class="school-banner-content">
+                        <h3>🏆 Школа 2072 — активный участник проекта «ИТ-вертикаль»</h3>
+                        <p>Мы готовим будущих инженеров и разработчиков с 7 класса</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Конкурсные списки 7 класс -->
+            <div id="lists" class="page">
+                <h1>
+                    <i class="fas fa-list-ol"></i>
+                    Конкурсные списки 7 класс
+                </h1>
+
+                <div class="card">
+                    <div class="filter-form">
+                        <div class="filter-group">
+                            <label for="filterLastName" class="filter-label">
+                                <i class="fas fa-user"></i> Фамилия
+                            </label>
+                            <input type="text" id="filterLastName" placeholder="Введите фамилию..." class="filter-control">
+                        </div>
+
+                        <div class="filter-group">
+                            <label for="filterMath" class="filter-label">
+                                <i class="fas fa-calculator"></i> Математика (мин)
+                            </label>
+                            <input type="number" id="filterMath" placeholder="От 2 до 5" class="filter-control" min="0" max="100">
+                        </div>
+
+                        <div class="filter-group">
+                            <label for="filterFunctional" class="filter-label">
+                                <i class="fas fa-brain"></i> Функц. грамотность (мин)
+                            </label>
+                            <input type="number" id="filterFunctional" placeholder="От 2 до 5" class="filter-control" min="0" max="100">
+                        </div>
+
+                        <div class="filter-group">
+                            <label for="filterAchievements" class="filter-label">
+                                <i class="fas fa-medal"></i> Инд. достижения (мин)
+                            </label>
+                            <input type="number" id="filterAchievements" placeholder="От 0 до 1" class="filter-control" min="0" max="50">
+                        </div>
+
+                        <div class="filter-group">
+                            <div class="filter-actions">
+                                <button class="btn btn-primary" id="showBtn">
+                                    <i class="fas fa-search"></i>
+                                    <span>Показать</span>
+                                </button>
+                                <button class="btn btn-secondary" id="clearBtn">
+                                    <i class="fas fa-times"></i>
+                                    <span>Очистить</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sort-hint">
+                        <i class="fas fa-info-circle"></i>
+                        Нажми на название столбца чтобы сортировать
+                        <span class="sort-hint-badge">
+                            <i class="fas fa-arrow-up"></i>
+                            <i class="fas fa-arrow-down"></i>
+                        </span>
+                    </div>
+
+                    <div class="table-container">
+                        <table id="tablica">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortirovat(0)">
+                                        <i class="fas fa-hashtag"></i> №
+                                    </th>
+                                    <th onclick="sortirovat(1)">
+                                        <i class="fas fa-user"></i> Фамилия
+                                    </th>
+                                    <th onclick="sortirovat(2)">
+                                        <i class="fas fa-calculator"></i> Математика
+                                    </th>
+                                    <th onclick="sortirovat(3)">
+                                        <i class="fas fa-brain"></i> Функциональная грамотность
+                                    </th>
+                                    <th onclick="sortirovat(4)">
+                                        <i class="fas fa-medal"></i> Индивидуальные достижения
+                                    </th>
+                                    <th onclick="sortirovat(5)">
+                                        <i class="fas fa-medal"></i> Сумма баллов
+                                    </th>
+                                </tr>
+                            </thead>
+                            <tbody id="telo-tablici">
+                                <tr>
+                                    <td colspan="6" class="no-data">
+                                        <i class="fas fa-database"></i>
+                                        <div>Тут пока никого нет</div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Подключаем скрипт -->
+    <script src="/script.js"></script>
+</body>
+</html>

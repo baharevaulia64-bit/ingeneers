@@ -1,0 +1,22 @@
+{
+  "name": "school-2072-it-vertical",
+  "version": "1.0.0",
+  "description": "Сервер для конкурса 7 класс ИТ-вертикаль школы 2072",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["school", "competition", "mysql"],
+  "author": "Школа 2072",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql2": "^3.6.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
